@@ -18,7 +18,7 @@
     "test": "turbo run test"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "dotenv-cli": "^11.1.0",
     "turbo": "^2.11.13",
     "typescript": "7.0.2"
