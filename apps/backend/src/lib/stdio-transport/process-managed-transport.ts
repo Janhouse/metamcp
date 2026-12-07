@@ -4,7 +4,7 @@ import { PassThrough, type Stream } from "node:stream"
 
 import type { Transport } from "@modelcontextprotocol/sdk/shared/transport.js"
 import type { JSONRPCMessage } from "@modelcontextprotocol/sdk/types.js"
-import spawn from "cross-spawn"
+import { spawn } from "cross-spawn"
 
 import logger from "@/utils/logger"
 

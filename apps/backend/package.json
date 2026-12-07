@@ -36,7 +36,6 @@
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
-    "@types/cross-spawn": "^6.0.6",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.11",
     "@types/pg": "^8.23.1",
