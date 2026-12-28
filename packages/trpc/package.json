@@ -13,13 +13,13 @@
   },
   "dependencies": {
     "@repo/zod-types": "workspace:*",
-    "@trpc/server": "^11.36.15",
+    "@trpc/server": "^11.37.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
     "tsup": "^9.0.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "exports": {
     ".": {

@@ -18,11 +18,11 @@
     "db:migrate:dev": "dotenv -e ../../.env.local -- drizzle-kit migrate"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@repo/trpc": "workspace:*",
     "@repo/zod-types": "workspace:*",
-    "@trpc/server": "^11.36.15",
-    "better-auth": "1.7.30",
+    "@trpc/server": "^11.37.2",
+    "better-auth": "1.7.31",
     "cors": "^2.8.6",
     "cross-spawn": "^8.0.0",
     "drizzle-orm": "^0.45.4",
@@ -43,7 +43,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "dotenv-cli": "^11.1.0",
     "drizzle-kit": "^0.31.11",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   },
   "keywords": [],
